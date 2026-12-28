@@ -10,4 +10,4 @@ Faço sites e aplicativos sob medida para pequenos negócios. No momento, meu pr
 
 ### Quer um site ou aplicativo?
 
-<a href="https://wa.me/5551989442394?text=Ol%C3%A1%2C%20Gustavo!%20Vi%20seu%20GitHub%20e%20quero%20um%20or%C3%A7amento."><img src="img/botao-whatsapp.svg" height="48" alt="Chamar no WhatsApp"></a> <a href="mailto:gustavorocha.hassdenteufel@gmail.com"><img src="img/botao-email.svg" height="48" alt="Mandar e-mail"></a>
+<a href="https://wa.me/5551989442394?text=Ol%C3%A1%2C%20Gustavo!%20Vi%20seu%20GitHub%20e%20quero%20um%20or%C3%A7amento."><img src="img/botao-whatsapp.svg" height="48" alt="Chamar no WhatsApp"></a> <a href="https://gustavorochah.github.io"><img src="img/botao-portfolio.svg" height="48" alt="Ver meu portfólio"></a> <a href="mailto:gustavorocha.hassdenteufel@gmail.com"><img src="img/botao-email.svg" height="48" alt="Mandar e-mail"></a>
