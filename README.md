@@ -1,16 +1,13 @@
-## Hi there 👋
+<img src="img/topo.svg" width="100%" alt="Gustavo Rocha. Faço sites para pequenos negócios e aplicativos para celular.">
 
-<!--
-**GustavoRochaH/GustavoRochaH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Faço sites e aplicativos sob medida para pequenos negócios. No momento, meu projeto principal é o **Stryve**, um app de treino que funciona sem internet e sem cadastro.
 
-Here are some ideas to get you started:
+<img src="img/stryve.svg" width="100%" alt="Stryve, app de treino de calistenia com 106 exercícios">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tecnologias que uso
+
+<img src="img/tecnologias.svg" width="100%" alt="HTML, CSS, JavaScript, TypeScript, React Native, Expo e SQLite">
+
+### Quer um site ou aplicativo?
+
+<a href="https://wa.me/5551989442394?text=Ol%C3%A1%2C%20Gustavo!%20Vi%20seu%20GitHub%20e%20quero%20um%20or%C3%A7amento."><img src="img/botao-whatsapp.svg" height="48" alt="Chamar no WhatsApp"></a> <a href="mailto:gustavorocha.hassdenteufel@gmail.com"><img src="img/botao-email.svg" height="48" alt="Mandar e-mail"></a>
